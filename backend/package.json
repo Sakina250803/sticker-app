@@ -1,0 +1,25 @@
+{
+  "name": "stickerbench-backend",
+  "version": "1.0.0",
+  "description": "CutLine Sticker Bench backend - AI background removal + sticker rendering",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.5",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.35.2",
+    "express-rate-limit": "^7.4.0"
+  },
+  "overrides": {
+    "sharp": "^0.35.2"
+  }
+}
